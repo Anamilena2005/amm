@@ -1,0 +1,31 @@
+{
+  "health": {
+    "title": "Control de salud",
+    "refresh.button": "Refrescar",
+    "stacktrace": "Seguimiento de pila",
+    "details": {
+      "details": "Detalles",
+      "properties": "Propiedades",
+      "name": "Nombre",
+      "value": "Valor",
+      "error": "Error"
+    },
+    "indicator": {
+      "diskSpace": "Espacio en disco",
+      "mail": "Correo Electrónico",
+      "livenessState": "estado de vida (funcionamiento de una aplicación)",
+      "readinessState": "estado o grado de preparación",
+      "ping": "Aplicación",
+      "db": "Base de Datos"
+    },
+    "table": {
+      "service": "Nombre del servicio",
+      "status": "Estado"
+    },
+    "status": {
+      "UNKNOWN": "DESCONOCIDO",
+      "UP": "LEVANTADO",
+      "DOWN": "CAÍDO"
+    }
+  }
+}

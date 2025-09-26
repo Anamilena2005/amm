@@ -1,0 +1,27 @@
+{
+  "enderApp": {
+    "city": {
+      "home": {
+        "title": "Ciudades",
+        "refreshListLabel": "Refrescar lista",
+        "createLabel": "Crear nueva Ciudad",
+        "createOrEditLabel": "Crear o editar Ciudad",
+        "notFound": "Ningúna Ciudad encontrado"
+      },
+      "created": "Una nueva Ciudad ha sido creada con el identificador {{ param }}",
+      "updated": "Una Ciudad ha sido actualizada con el identificador {{ param }}",
+      "deleted": "Una Ciudad ha sido eliminada con el identificador {{ param }}",
+      "delete": {
+        "question": "¿Seguro que quiere eliminar la Ciudad {{ id }}?"
+      },
+      "detail": {
+        "title": "Ciudad"
+      },
+      "id": "ID",
+      "name": "Nombre",
+      "stateCity": "Ciudad-estado",
+      "customers": "Clientes",
+      "departament": "Departamento"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "enderApp": {
+    "director": {
+      "home": {
+        "title": "Directores",
+        "refreshListLabel": "Refrescar lista",
+        "createLabel": "Crear nuevo Director",
+        "createOrEditLabel": "Crear o editar Director",
+        "notFound": "Ningún Director encontrado"
+      },
+      "created": "Un nuevo Director ha sido creado con el identificador {{ param }}",
+      "updated": "Un Director ha sido actualizado con el identificador {{ param }}",
+      "deleted": "Un Director ha sido eliminado con el identificador {{ param }}",
+      "delete": {
+        "question": "¿Seguro que quiere eliminar Director {{ id }}?"
+      },
+      "detail": {
+        "title": "Director"
+      },
+      "id": "ID",
+      "nameDirector": "Nombre del Director",
+      "lasNameDirector": "Apellido del Director",
+      "picture": "Foto",
+      "yearbirth": "Año de nacimiento"
+    }
+  }
+}

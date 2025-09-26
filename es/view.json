@@ -1,0 +1,27 @@
+{
+  "enderApp": {
+    "view": {
+      "home": {
+        "title": "Vistas",
+        "refreshListLabel": "Refrescar lista",
+        "createLabel": "Crear nueva Vista",
+        "createOrEditLabel": "Crear o editar Vista",
+        "notFound": "Ningún Vista encontrado"
+      },
+      "created": "Una nuevo Vista ha sido creada con el identificador {{ param }}",
+      "updated": "Una Vista ha sido actualizada con el identificador {{ param }}",
+      "deleted": "Una Vista ha sido eliminada con el identificador {{ param }}",
+      "delete": {
+        "question": "¿Seguro que quiere eliminar Vista {{ id }}?"
+      },
+      "detail": {
+        "title": "Vista"
+      },
+      "id": "ID",
+      "timeSeen": "Tiempo visto",
+      "duration": "Duración",
+      "customer": "Cliente",
+      "audiovisualContent": "Contenido audiovisual"
+    }
+  }
+}

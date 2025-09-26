@@ -1,0 +1,27 @@
+{
+  "enderApp": {
+    "actorAudiovisualContent": {
+      "home": {
+        "title": "Actor Audiovisual Contents",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Actor Audiovisual Content",
+        "createOrEditLabel": "Create or edit a Actor Audiovisual Content",
+        "notFound": "No Actor Audiovisual Contents found"
+      },
+      "created": "A new Actor Audiovisual Content is created with identifier {{ param }}",
+      "updated": "A Actor Audiovisual Content is updated with identifier {{ param }}",
+      "deleted": "A Actor Audiovisual Content is deleted with identifier {{ param }}",
+      "delete": {
+        "question": "Are you sure you want to delete Actor Audiovisual Content {{ id }}?"
+      },
+      "detail": {
+        "title": "Actor Audiovisual Content"
+      },
+      "id": "ID",
+      "actorType": "Actor Type",
+      "character": "Character",
+      "audiovisualContent": "Audiovisual Content",
+      "actor": "Actor"
+    }
+  }
+}

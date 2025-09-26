@@ -1,0 +1,28 @@
+{
+  "enderApp": {
+    "bill": {
+      "home": {
+        "title": "Facturas",
+        "refreshListLabel": "Refrescar lista",
+        "createLabel": "Crear nueva Factura",
+        "createOrEditLabel": "Crear o editar Factura",
+        "notFound": "Ningúna Factura encontrada"
+      },
+      "created": "Una nueva Factura ha sido creada con el identificador {{ param }}",
+      "updated": "Una Factura ha sido actualizada con el identificador {{ param }}",
+      "deleted": "Una Factura ha sido eliminada con el identificador {{ param }}",
+      "delete": {
+        "question": "¿Seguro que quiere eliminar la Factura {{ id }}?"
+      },
+      "detail": {
+        "title": "Factura"
+      },
+      "id": "ID",
+      "purchaseDate": "Fecha de compra",
+      "yeard": "Año",
+      "numberBill": "Factura numérica",
+      "billMembreship": "Membresía del proyecto de ley",
+      "customer": "Cliente"
+    }
+  }
+}

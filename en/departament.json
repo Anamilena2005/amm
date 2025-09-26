@@ -1,0 +1,26 @@
+{
+  "enderApp": {
+    "departament": {
+      "home": {
+        "title": "Departaments",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Departament",
+        "createOrEditLabel": "Create or edit a Departament",
+        "notFound": "No Departaments found"
+      },
+      "created": "A new Departament is created with identifier {{ param }}",
+      "updated": "A Departament is updated with identifier {{ param }}",
+      "deleted": "A Departament is deleted with identifier {{ param }}",
+      "delete": {
+        "question": "Are you sure you want to delete Departament {{ id }}?"
+      },
+      "detail": {
+        "title": "Departament"
+      },
+      "id": "ID",
+      "departamentName": "Departament Name",
+      "stateDepartament": "State Departament",
+      "city": "City"
+    }
+  }
+}

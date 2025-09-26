@@ -1,0 +1,30 @@
+{
+  "enderApp": {
+    "membreship": {
+      "home": {
+        "title": "Membreships",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Membreship",
+        "createOrEditLabel": "Create or edit a Membreship",
+        "notFound": "No Membreships found"
+      },
+      "created": "A new Membreship is created with identifier {{ param }}",
+      "updated": "A Membreship is updated with identifier {{ param }}",
+      "deleted": "A Membreship is deleted with identifier {{ param }}",
+      "delete": {
+        "question": "Are you sure you want to delete Membreship {{ id }}?"
+      },
+      "detail": {
+        "title": "Membreship"
+      },
+      "id": "ID",
+      "membershipName": "Membership Name",
+      "price": "Price",
+      "duration": "Duration",
+      "imagen": "Imagen",
+      "description": "Description",
+      "stateMembreship": "State Membreship",
+      "billMembreship": "Bill Membreship"
+    }
+  }
+}

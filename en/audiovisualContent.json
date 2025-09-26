@@ -1,0 +1,34 @@
+{
+  "enderApp": {
+    "audiovisualContent": {
+      "home": {
+        "title": "Audiovisual Contents",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Audiovisual Content",
+        "createOrEditLabel": "Create or edit a Audiovisual Content",
+        "notFound": "No Audiovisual Contents found"
+      },
+      "created": "A new Audiovisual Content is created with identifier {{ param }}",
+      "updated": "A Audiovisual Content is updated with identifier {{ param }}",
+      "deleted": "A Audiovisual Content is deleted with identifier {{ param }}",
+      "delete": {
+        "question": "Are you sure you want to delete Audiovisual Content {{ id }}?"
+      },
+      "detail": {
+        "title": "Audiovisual Content"
+      },
+      "id": "ID",
+      "tittle": "Tittle",
+      "relaseDate": "Relase Date",
+      "description": "Description",
+      "duration": "Duration",
+      "ageRating": "Age Rating",
+      "trailerURL": "Trailer URL",
+      "countryProduction": "Country Production",
+      "ratingPromedy": "Rating Promedy",
+      "view": "View",
+      "actorAudiovisualContent": "Actor Audiovisual Content",
+      "filmGenre": "Film Genre"
+    }
+  }
+}

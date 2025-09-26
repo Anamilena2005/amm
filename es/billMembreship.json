@@ -1,0 +1,28 @@
+{
+  "enderApp": {
+    "billMembreship": {
+      "home": {
+        "title": "Membresías de facturación",
+        "refreshListLabel": "Refrescar lista",
+        "createLabel": "Crear nueva Membresís de facturación",
+        "createOrEditLabel": "Crear o editar Membresía de facturación",
+        "notFound": "Ningúna Membresía de facturación encontrado"
+      },
+      "created": "Una nueva Membresía de facturación ha sido creado con el identificador {{ param }}",
+      "updated": "Una Membresía de facturación ha sido actualizada con el identificador {{ param }}",
+      "deleted": "Una Membresía de facturación ha sido eliminada con el identificador {{ param }}",
+      "delete": {
+        "question": "¿Seguro que quiere eliminar la Membresía de facturación {{ id }}?"
+      },
+      "detail": {
+        "title": "Membresía de facturación"
+      },
+      "id": "ID",
+      "finalDate": "Fecha final",
+      "inicialDate": "Fecha de inicio",
+      "salePrice": "Precio de venta",
+      "bill": "Factura",
+      "membreship": "Membresia"
+    }
+  }
+}

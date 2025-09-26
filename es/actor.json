@@ -1,0 +1,27 @@
+{
+  "enderApp": {
+    "actor": {
+      "home": {
+        "title": "Actores",
+        "refreshListLabel": "Refrescar lista",
+        "createLabel": "Crear nuevo Actor",
+        "createOrEditLabel": "Crear o editar Actor",
+        "notFound": "Ningún Actor encontrado"
+      },
+      "created": "Un nuevo Actor ha sido creado con el identificador {{ param }}",
+      "updated": "Un Actor ha sido actualizado con el identificador {{ param }}",
+      "deleted": "Un Actor ha sido eliminado con el identificador {{ param }}",
+      "delete": {
+        "question": "¿Seguro que quiere eliminar el Actor {{ id }}?"
+      },
+      "detail": {
+        "title": "Actor"
+      },
+      "id": "ID",
+      "nameActor": "Nombre del Actor",
+      "lastNameActor": "Apellido del Actor",
+      "picture": "Foto",
+      "actorAudiovisualContent": "Actor Contenido Audiovisual"
+    }
+  }
+}

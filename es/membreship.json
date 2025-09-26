@@ -1,0 +1,30 @@
+{
+  "enderApp": {
+    "membreship": {
+      "home": {
+        "title": "Membresías",
+        "refreshListLabel": "Refrescar lista",
+        "createLabel": "Crear nueva Membresía",
+        "createOrEditLabel": "Crear o editar Membresía",
+        "notFound": "Ningúna Membresía encontrada"
+      },
+      "created": "Una nueva Membresía ha sido creada con el identificador {{ param }}",
+      "updated": "Una Membresía ha sido actualizada con el identificador {{ param }}",
+      "deleted": "Una Membresía ha sido eliminada con el identificador {{ param }}",
+      "delete": {
+        "question": "¿Seguro que quiere eliminar la Membresía {{ id }}?"
+      },
+      "detail": {
+        "title": "Membresía"
+      },
+      "id": "ID",
+      "membershipName": "Nombre de la Membresía",
+      "price": "Precio",
+      "duration": "Duración",
+      "imagen": "Imagen",
+      "description": "Descripción",
+      "stateMembreship": "Estado Membresía",
+      "billMembreship": "Membresía de facturación"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "enderApp": {
+    "filmGenre": {
+      "home": {
+        "title": "Géneros cinematográficos",
+        "refreshListLabel": "Refrescar lista",
+        "createLabel": "Crear nuevo Género cinematográfico",
+        "createOrEditLabel": "Crear o editar Género cinematográfico",
+        "notFound": "Ningún Género cinematográfico encontrado"
+      },
+      "created": "Un nuevo Género cinematográfico ha sido creado con el identificador {{ param }}",
+      "updated": "Un Género cinematográfico ha sido actualizado con el identificador {{ param }}",
+      "deleted": "Un Género cinematográfico ha sido eliminado con el identificador {{ param }}",
+      "delete": {
+        "question": "¿Seguro que quiere eliminar el Género cinematográfico {{ id }}?"
+      },
+      "detail": {
+        "title": "Género cinematográfico"
+      },
+      "id": "ID",
+      "movieGenre": "Género cinematográfico",
+      "audiovisualContent": "Contenido audiovisual",
+      "customer": "Cliente"
+    }
+  }
+}

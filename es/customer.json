@@ -1,0 +1,35 @@
+{
+  "enderApp": {
+    "customer": {
+      "home": {
+        "title": "Clientes",
+        "refreshListLabel": "Refrescar lista",
+        "createLabel": "Crear nuevo Cliente",
+        "createOrEditLabel": "Crear o editar Cliente",
+        "notFound": "Ningún Cliente encontrado"
+      },
+      "created": "Un nuevo Cliente ha sido creado con el identificador {{ param }}",
+      "updated": "Un Cliente ha sido actualizado con el identificador {{ param }}",
+      "deleted": "Un Cliente ha sido eliminado con el identificador {{ param }}",
+      "delete": {
+        "question": "¿Seguro que quiere eliminar al Cliente {{ id }}?"
+      },
+      "detail": {
+        "title": "Cliente"
+      },
+      "id": "ID",
+      "documentNumber": "Número de documento",
+      "firstName": "Primer Nombre",
+      "secondName": "Segundo Nombre",
+      "firstLasName": "Primer Apellido",
+      "secondLastName": "Segundo Apellido",
+      "user": "Usuario",
+      "bill": "Factura",
+      "view": "Vistas",
+      "filmGenre": "Género cinematográfico",
+      "documentType": "Tipo de documento",
+      "sex": "Sexo",
+      "cities": "Ciudades"
+    }
+  }
+}
